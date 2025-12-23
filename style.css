@@ -1,0 +1,431 @@
+body {
+  margin: 0;
+}
+.clear-fix {
+  clear: both;
+}
+
+.container {
+  width: 85%;
+  margin: auto;
+}
+.hero {
+  text-align: center;
+}
+
+.container .content {
+  width: 50%;
+  float: left;
+}
+.container .hero_image {
+  width: 35%;
+  float: right;
+  padding: 10px;
+  margin-right: 2%;
+}
+.hero_image img {
+  width: 80%;
+  border-radius: 60px;
+}
+.one {
+  padding: 2%;
+  border-radius: 20px;
+  color: white;
+  background-color: black;
+  border: none;
+}
+.two {
+  padding: 2%;
+  border-radius: 20px;
+  border: none;
+}
+/* start tittle bta3 why choose  */
+.why-choose-us .container .tittle {
+  text-align: center;
+  padding: 5%;
+}
+
+/* end start bta3t why choose */
+
+/* start border-raduis el raduis el gowa el squar */
+.card .border {
+  border: solid 5px rgb(180, 217, 92);
+
+}
+
+.cardd .border {
+  border: solid 5px rgb(180, 217, 92);
+
+}
+
+.carddd .border {
+  border: solid 5px rgb(180, 217, 92);
+
+}
+/* end */
+
+.benefit-cards {
+  text-align: center;
+}
+
+.benefit-cards .card {
+  width: 20%;
+  background-color: oklch(93.2% 0.032 255.585);
+  float: left;
+  margin: 50px;
+  border-radius: 25px;
+  padding: 30px;
+}
+
+.benefit-cards .cardd {
+  width: 20%;
+  background-color: oklch(95% 0.052 163.051);
+  float: left;
+  margin: 50px;
+  border-radius: 25px;
+  padding: 30px;
+}
+
+.benefit-cards .carddd {
+  width: 20%;
+  background-color: oklch(94.6% 0.033 307.174);
+  float: left;
+  margin: 56px;
+  border-radius: 25px;
+  padding: 30px;
+}
+/* <!-- start more-benefit --> */
+
+.more-benefit .image img {
+  width: 100%;
+  border-radius: 50px;
+}
+
+.more-benefit .image {
+  width: 40%;
+  float: left;
+}
+
+.more-benefit .content {
+  width: 40%;
+  float: right;
+}
+
+/* end more-benefit */
+
+/* section el testimonials */
+
+.testimonials .container .tittle {
+  text-align: center;
+}
+.review .card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50px;
+}
+
+.review .cardd img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50px;
+}
+
+.review .carddd img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50px;
+}
+
+.review .card {
+  background-color: oklch(97% 0.014 254.604);
+  text-align: center;
+  float: left;
+  padding: 10px;
+  border-radius: 10%;
+  margin: 70px;
+}
+
+.review .cardd {
+  background-color: oklch(97.9% 0.021 166.113);
+  text-align: center;
+  float: left;
+  padding: 10px;
+  border-radius: 10%;
+  margin: 70px;
+}
+
+.review .carddd {
+  background-color: oklch(97.7% 0.014 308.299);
+  text-align: center;
+  float: left;
+  border-radius: 10%;
+  padding: 10px;
+  margin: 70px;
+}
+/* card 1 */
+.review .card .author-image {
+  float: right;
+}
+
+.review .card .card-header {
+  float: right;
+}
+/* end card 1 */
+
+/* card 2 */
+.review .cardd .author-image {
+  float: right;
+}
+
+.review .cardd .card-header {
+  float: right;
+}
+/* end card 2 */
+
+/* card 3 */
+
+.review .carddd .author-image {
+  float: left;
+}
+
+.review .carddd .card-header {
+  float: right;
+}
+
+/* end card 3*/
+
+/* start statistics */
+.testimonials .statistics {
+  background-color: oklch(96.8% 0.007 247.896);
+  border-radius: 40px;
+}
+.statistics .head-one {
+  float: left;
+  margin: 70px;
+}
+.statistics .head-two {
+  float: left;
+  margin: 70px;
+}
+.statistics .head-three {
+  float: left;
+  margin: 70px;
+}
+.statistics .head-four {
+  float: left;
+  margin: 70px;
+}
+/* end statistics */
+
+/* form-group */
+.membership-form .container .tittle {
+  text-align: center;
+}
+
+.form-group .first-name {
+  float: left;
+}
+.first-name label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 20px;
+  margin-top: 5px;
+}
+.first-name input {
+  width: 200%;
+  padding: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.form-group .last-name {
+  float: right;
+}
+.last-name label {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 8px;
+  margin-top: 5px;
+}
+.last-name input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.email label {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 8px;
+  margin-top: 5px;
+}
+.email input {
+  width: 30%;
+  padding: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.phone label {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 8px;
+  margin-top: 5px;
+}
+.phone input {
+  width: 30%;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+
+.membership-type label {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 8px;
+  margin-top: 5px;
+}
+.membership-type input {
+  width: 30%;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+
+.fitness-goals label {
+  display: block;
+  font-size: 20px;
+  margin-bottom: 8px;
+  margin-top: 5px;
+}
+.fitness-goals input {
+  width: 35%;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  padding: 25px;
+}
+
+.submit {
+  padding: 15px;
+  margin-bottom: 5px;
+  margin-top: 15px;
+  color: #ccc;
+  background-color: black;
+  font-size: 30px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* end form-group */
+.footer .container .content {
+  width: 100%;
+  background-color: oklch(21% 0.034 264.665);
+  color: #fff;
+  padding: 50px;
+}
+.content-one p {
+  color: oklch(70.7% 0.022 261.325);
+}
+
+.social li {
+  display: inline-block;
+  margin-right: 5px;
+}
+.social .facebook {
+  color: oklch(70.7% 0.022 261.325);
+  margin-right: 5px;
+}
+.social .instagram {
+  color: oklch(70.7% 0.022 261.325);
+  margin-right: 5px;
+}
+.social .twitter {
+  color: oklch(70.7% 0.022 261.325);
+  margin-right: 5px;
+}
+
+.content-two .quick li a{
+  color: oklch(70.7% 0.022 261.325);
+  padding top: 10px;
+}
+
+.content-one {
+  float: left;
+  padding: 50px;
+}
+
+.content-two {
+  float: left;
+  padding: 50px;
+  color: oklch(70.7% 0.022 261.325);
+}
+
+.content-three {
+  float: left;
+  padding: 50px;
+}
+.content-three .adress {
+  margin: 5px;
+}
+.adress .head {
+  font-size: 15px;
+  margin: 5px;
+}
+.adress .praghraph {
+  color: oklch(70.7% 0.022 261.325);
+}
+.content-three .phone {
+  font-size: 15pxz;
+  margin: 5px;
+}
+.phone .h {
+  font-size: 15px;
+  margin: 5px;
+}
+.phone .p {
+  color: oklch(70.7% 0.022 261.325);
+}
+
+.hours {
+  font-size: 15px;
+  margin: 5px;
+}
+.hours .p {
+  color: oklch(70.7% 0.022 261.325);
+}
+/* ---------------------------------------------- */
+.border p {
+  color: oklch(55.1% 0.027 264.364);
+}
+.border-main{
+  padding-top: 5px;
+  background-color: oklch(21% 0.034 264.665);
+
+}
+.border {
+  float: left;
+  margin-top: 5px;
+}
+
+.border-two {
+  color: oklch(55.1% 0.027 264.364);
+  padding-left: 30px;
+  float: right;
+  margin-top: 20px;
+}
+ 
+.border-two .privacy{
+  padding: 10px;
+}
+
+.border-two .terms{
+  padding: 10px;
+}
+.border-two .cookie{
+  padding: 10px;
+}
+
+
+.border-two a {
+  color: oklch(55.1% 0.027 264.364);
+}
